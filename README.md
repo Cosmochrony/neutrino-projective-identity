@@ -22,7 +22,12 @@ oscillation formalism as the operational effective description.
 
 ## Status
 
-Working note, v1.0.1. Structural note; no quantitative predictions at this stage.
+Working note, v1.1. Structural note; no quantitative predictions at this stage.
+Version 1.1 aligns the statements imported from Q14 with its current contract: the fermionic sector is described by
+the admissible spinor bundle and its projective endomorphism only conditionally, under a Lorentzian spin solder
+[H-Spin] and a distinct weak factor [H-Weak] that no source supplies, with a supplied Heisenberg carrier and the
+continuum hypotheses inherited by the connection; the invisibility of the chiral polar factor to $E_\Pi^2$ is stated
+under the hypotheses of the projected Yukawa operator note. The structural reading of the note is unchanged.
 
 ## Build
 
