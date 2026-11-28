@@ -27,7 +27,8 @@ Version 1.1 aligns the statements imported from Q14 with its current contract: t
 the admissible spinor bundle and its projective endomorphism only conditionally, under a Lorentzian spin solder
 [H-Spin] and a distinct weak factor [H-Weak] that no source supplies, with a supplied Heisenberg carrier and the
 continuum hypotheses inherited by the connection; the invisibility of the chiral polar factor to $E_\Pi^2$ is stated
-under the hypotheses of the projected Yukawa operator note. The structural reading of the note is unchanged.
+under the hypotheses of the projected Yukawa operator note, and the open derivation of mixing
+magnitudes is attributed to the fact that the present stratum does not determine the chiral polar class. The structural reading of the note is unchanged.
 
 ## Build
 
